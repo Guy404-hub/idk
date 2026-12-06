@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:string",
+    "minecraft:string",
+    "minecraft:glowstone_dust",
+    "minecraft:lime_dye"
+  ],
+  "result": {
+    "id": "christmaslights:christmas_lights_light_green",
+    "count": 4
+  }
+}

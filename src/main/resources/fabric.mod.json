@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "christmaslights",
+  "version": "${version}",
+  "name": "Christmas Lights",
+  "description": "Wall-mounted, blinking christmas light strings in 5 colours. Neighbouring pieces connect seamlessly.",
+  "authors": [
+    "Claude"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/christmaslights/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.christmaslights.ChristmasLights"
+    ],
+    "client": [
+      "com.christmaslights.client.ChristmasLightsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
