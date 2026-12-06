@@ -1,6 +1,5 @@
 package com.christmaslights;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;
@@ -22,7 +21,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * height, so any two pieces (of any colour) placed side by side on a wall line up.
  */
 public class WallLightsBlock extends Block {
-	public static final MapCodec<WallLightsBlock> CODEC = simpleCodec(WallLightsBlock::new);
 	public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
 
 	private static final VoxelShape NORTH = Block.box(0, 8, 14, 16, 14, 16);
@@ -33,11 +31,6 @@ public class WallLightsBlock extends Block {
 	public WallLightsBlock(Properties properties) {
 		super(properties);
 		registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH));
-	}
-
-	@Override
-	protected MapCodec<? extends Block> codec() {
-		return CODEC;
 	}
 
 	@Override

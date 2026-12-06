@@ -1,6 +1,6 @@
 package com.christmaslights;
 
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -12,7 +12,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.PushReaction;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -36,19 +35,18 @@ public final class ModBlocks {
 				.noOcclusion()
 				.instabreak()
 				.lightLevel(state -> 10)
-				.sound(SoundType.WOOL)
-				.pushReaction(PushReaction.DESTROY));
+				.sound(SoundType.WOOL));
 		Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 
 		ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id);
-		BlockItem item = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescription());
+		BlockItem item = new BlockItem(block, new Item.Properties().setId(itemKey));
 		Registry.register(BuiltInRegistries.ITEM, itemKey, item);
 		ITEMS.add(item);
 		return block;
 	}
 
 	public static void init() {
-		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
 				.register(entries -> ITEMS.forEach(entries::accept));
 	}
 
