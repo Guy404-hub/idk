@@ -34,7 +34,6 @@ public final class ModBlocks {
 				.noCollision()
 				.noOcclusion()
 				.instabreak()
-				.lightLevel(state -> 10)
 				.sound(SoundType.WOOL));
 		Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 

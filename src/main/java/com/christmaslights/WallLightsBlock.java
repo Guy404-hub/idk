@@ -17,16 +17,16 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
- * A wall-mounted string of lights. The wire always runs edge to edge at the same
+ * A wall-mounted garland. The greenery always runs edge to edge at the same
  * height, so any two pieces (of any colour) placed side by side on a wall line up.
  */
 public class WallLightsBlock extends Block {
 	public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
 
-	private static final VoxelShape NORTH = Block.box(0, 8, 14, 16, 14, 16);
-	private static final VoxelShape SOUTH = Block.box(0, 8, 0, 16, 14, 2);
-	private static final VoxelShape EAST = Block.box(0, 8, 0, 2, 14, 16);
-	private static final VoxelShape WEST = Block.box(14, 8, 0, 16, 14, 16);
+	private static final VoxelShape NORTH = Block.box(0, 3, 8, 16, 16, 16);
+	private static final VoxelShape SOUTH = Block.box(0, 3, 0, 16, 16, 8);
+	private static final VoxelShape EAST = Block.box(0, 3, 0, 8, 16, 16);
+	private static final VoxelShape WEST = Block.box(8, 3, 0, 16, 16, 16);
 
 	public WallLightsBlock(Properties properties) {
 		super(properties);

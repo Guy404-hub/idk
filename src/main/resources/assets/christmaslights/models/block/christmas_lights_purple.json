@@ -1,8 +1,10 @@
 {
   "parent": "christmaslights:block/lights_base",
   "textures": {
-    "wire": "christmaslights:block/wire",
-    "bulb_a": "christmaslights:block/bulb_purple_a",
-    "bulb_b": "christmaslights:block/bulb_purple_b"
+    "berry": "christmaslights:block/berry_purple",
+    "ribbon": "christmaslights:block/ribbon_purple",
+    "gold": "christmaslights:block/gold",
+    "string": "christmaslights:block/string",
+    "bell": "christmaslights:block/bell"
   }
 }
