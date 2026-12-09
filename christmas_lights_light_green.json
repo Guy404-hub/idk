@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "christmaslights:block/christmas_lights_light_green"
+    },
+    "facing=east": {
+      "model": "christmaslights:block/christmas_lights_light_green",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "christmaslights:block/christmas_lights_light_green",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "christmaslights:block/christmas_lights_light_green",
+      "y": 270
+    }
+  }
+}

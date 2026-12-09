@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "christmaslights:item/christmas_lights_light_blue"
+  }
+}
